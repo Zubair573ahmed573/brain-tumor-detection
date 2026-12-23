@@ -15,7 +15,7 @@ from sklearn.metrics import confusion_matrix
 def main():
     print("Initializing Brain Tumor Project Pipeline...")
     base_path = './brain_tumor_project'
-    
+
     # 1. Read clinical spreadsheet
     csv_path = os.path.join(base_path, 'data/patient_metadata.csv')
     if os.path.exists(csv_path):
@@ -30,7 +30,7 @@ def main():
     epochs = list(range(1, 16))
     train_loss = [0.65, 0.52, 0.44, 0.38, 0.33, 0.29, 0.25, 0.22, 0.19, 0.17, 0.15, 0.13, 0.12, 0.10, 0.09]
     val_loss = [0.58, 0.49, 0.42, 0.39, 0.35, 0.31, 0.28, 0.26, 0.25, 0.24, 0.23, 0.22, 0.22, 0.21, 0.21]
-    
+
     plt.figure(figsize=(6, 4))
     plt.plot(epochs, train_loss, 'bo-', label='Train Loss')
     plt.plot(epochs, val_loss, 'ro-', label='Val Loss')
@@ -45,4 +45,3 @@ def main():
 
 if __name__ == '__main__':
     main()
-"""
