@@ -1,0 +1,51 @@
+Patient_ID,Age,Gender,Diagnosis,Tumor_Size_cm,Severity_Level
+PAT_001,49,Male,Glioma,3.06,Moderate
+PAT_002,29,Female,Glioma,2.2,Mild
+PAT_003,35,Female,Meningioma,5.84,Severe
+PAT_004,24,Male,Glioma,2.44,Mild
+PAT_005,41,Male,Meningioma,1.74,Mild
+PAT_006,79,Male,Glioma,1.65,Mild
+PAT_007,29,Female,Glioma,5.72,Severe
+PAT_008,65,Male,Glioma,2.76,Moderate
+PAT_009,27,Male,Meningioma,4.67,Severe
+PAT_010,31,Female,No Tumor,0.0,Normal
+PAT_011,58,Male,No Tumor,0.0,Normal
+PAT_012,22,Male,Meningioma,5.57,Severe
+PAT_013,58,Female,Meningioma,4.5,Severe
+PAT_014,71,Female,Pituitary,2.94,Moderate
+PAT_015,78,Female,Meningioma,5.71,Severe
+PAT_016,46,Female,Glioma,4.68,Severe
+PAT_017,18,Male,Glioma,2.19,Mild
+PAT_018,64,Male,Pituitary,5.12,Severe
+PAT_019,23,Male,No Tumor,0.0,Normal
+PAT_020,30,Male,Pituitary,4.8,Severe
+PAT_021,47,Male,Pituitary,2.97,Moderate
+PAT_022,58,Female,Meningioma,2.0,Mild
+PAT_023,67,Male,Pituitary,4.56,Severe
+PAT_024,37,Female,Glioma,5.23,Severe
+PAT_025,65,Female,Pituitary,2.84,Moderate
+PAT_026,76,Female,Meningioma,3.18,Moderate
+PAT_027,26,Female,Pituitary,2.78,Moderate
+PAT_028,69,Female,Glioma,2.2,Mild
+PAT_029,47,Male,Pituitary,4.27,Moderate
+PAT_030,69,Male,Pituitary,2.95,Moderate
+PAT_031,77,Male,Pituitary,4.29,Moderate
+PAT_032,52,Female,Meningioma,2.81,Moderate
+PAT_033,62,Female,No Tumor,0.0,Normal
+PAT_034,26,Male,Glioma,2.78,Moderate
+PAT_035,75,Female,Glioma,1.98,Mild
+PAT_036,37,Male,Glioma,5.94,Severe
+PAT_037,28,Male,Glioma,1.12,Mild
+PAT_038,30,Female,No Tumor,0.0,Normal
+PAT_039,49,Male,Glioma,3.74,Moderate
+PAT_040,61,Female,Pituitary,3.8,Moderate
+PAT_041,41,Male,Pituitary,1.37,Mild
+PAT_042,18,Female,Meningioma,5.46,Severe
+PAT_043,59,Male,Glioma,1.55,Mild
+PAT_044,73,Male,No Tumor,0.0,Normal
+PAT_045,27,Male,Meningioma,4.13,Moderate
+PAT_046,65,Male,Meningioma,1.5,Mild
+PAT_047,26,Female,Pituitary,4.55,Severe
+PAT_048,54,Female,Pituitary,5.41,Severe
+PAT_049,37,Male,Pituitary,4.48,Moderate
+PAT_050,53,Female,Meningioma,2.33,Mild
